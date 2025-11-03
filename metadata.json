@@ -1,0 +1,5 @@
+{
+  "name": "Glossário - EFAF",
+  "description": "An application that takes a video transcript and generates a glossary of programming and technical terms using Gemini.",
+  "requestFramePermissions": []
+}
